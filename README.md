@@ -4,7 +4,7 @@
 
 <a href="https://github.com/Sylvia-zhuojia/interactive-prd-review"><picture><source media="(max-width: 700px)" srcset="./assets/prd-m.webp"><img width="100%" src="./assets/prd.webp" alt="交互式 PRD 评审 · 点原型上的编号，查看对应规则和微信示例。"></picture></a>
 
-<a href="https://github.com/Sylvia-zhuojia/tubuguai-teleprompter"><picture><source media="(max-width: 700px)" srcset="./assets/prompt-m.webp"><img width="100%" src="./assets/prompt.webp" alt="兔不乖的提词器 · 录口播，稿子跟着你的语速走。查看 iOS 项目。"></picture></a>
+<a href="https://github.com/Sylvia-zhuojia/tubuguai-teleprompter"><picture><source media="(max-width: 700px)" srcset="./assets/prompt-m.webp"><img width="100%" src="./assets/prompt.webp" alt="兔不乖的提词器 · 语音跟读界面用粉色标出已读内容，高亮当前词。查看 iOS 项目。"></picture></a>
 
 <a href="https://github.com/Sylvia-zhuojia/tubuguai-assistant"><picture><source media="(max-width: 700px)" srcset="./assets/media-m.webp"><img width="100%" src="./assets/media.webp" alt="兔不乖自媒体助手 · 多平台排期、分发和数据。"></picture></a>
 
