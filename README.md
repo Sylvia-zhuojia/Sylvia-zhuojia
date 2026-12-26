@@ -51,4 +51,4 @@
 <p align="center">微信公众号　<strong>兔不乖的AI星球</strong><br>小红书　<strong>兔不乖🐰</strong>　<code>4121000834</code><br>抖音　<strong>兔不乖😈</strong>　<code>76887114876</code></p>
 </details>
 
-<p align="center"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" width="100%" srcset="./assets/farewell-m-still.webp"><source media="(prefers-reduced-motion: reduce)" width="100%" srcset="./assets/farewell-still.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/farewell-m.webp"><img width="100%" src="./assets/farewell.webp" alt="保持漂亮，保持好奇，保持不乖。 Stay curious. Stay a little wild. ♡"></picture></p>
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" width="100%" srcset="./assets/just-do-it-m-still.webp"><source media="(prefers-reduced-motion: reduce)" width="100%" srcset="./assets/just-do-it-still.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/just-do-it-m.webp"><img width="100%" src="./assets/just-do-it.webp" alt="just do it"></picture></p>
