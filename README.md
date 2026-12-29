@@ -6,6 +6,8 @@
 
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" width="100%" srcset="./assets/work-m-dark.webp"><source media="(prefers-color-scheme: dark)" width="100%" srcset="./assets/work-dark.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/work-m.webp"><img width="100%" src="./assets/work.webp" alt="AI 产品与工作流"></picture></p>
 
+<p align="center"><a href="https://github.com/Sylvia-zhuojia/duizhaobu"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" width="100%" srcset="./assets/zhijian-m-still.webp"><source media="(prefers-reduced-motion: reduce)" width="100%" srcset="./assets/zhijian-still.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/zhijian-m.webp"><img width="100%" src="./assets/zhijian.webp" alt="兔不乖·知间 · 知自己，知彼此。从一个困惑出发，对照 MBTI、盖洛普、星盘、八字和紫微，了解自己和两个人的相处方式。查看离线工作台和 Codex Skill。"></picture></a></p>
+
 <p align="center"><a href="https://sylvia-zhuojia.github.io/kitroom/"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" width="100%" srcset="./assets/kitroom-bunny-m-still.webp"><source media="(prefers-reduced-motion: reduce)" width="100%" srcset="./assets/kitroom-bunny-still.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/kitroom-bunny-m.webp"><img width="100%" src="./assets/kitroom-bunny.webp" alt="兔不乖的组件工作台 · Kitroom · 在线试用来自 11 个开源库的 100 种交互效果，复制 AI 提示词或 React 代码。"></picture></a></p>
 
 <p align="center"><a href="https://sylvia-zhuojia.github.io/pm-evidence-agent/"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" width="100%" srcset="./assets/evidence-m-still.webp"><source media="(prefers-reduced-motion: reduce)" width="49%" srcset="./assets/evidence-still.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/evidence-m.webp"><img width="49%" src="./assets/evidence.webp" alt="PM Evidence Agent · 从会议记录追溯每个产品决策。打开在线工作台。"></picture></a> <a href="https://github.com/Sylvia-zhuojia/interactive-prd-review/releases/latest/download/wechat.html"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" width="100%" srcset="./assets/prd-m-still.webp"><source media="(prefers-reduced-motion: reduce)" width="49%" srcset="./assets/prd-still.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/prd-m.webp"><img width="49%" src="./assets/prd.webp" alt="交互式 PRD 评审 · 点原型上的编号查看规则，下载微信示例 HTML。"></picture></a></p>
@@ -16,7 +18,7 @@
 
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" width="100%" srcset="./assets/outdoors-m-dark.webp"><source media="(prefers-color-scheme: dark)" width="100%" srcset="./assets/outdoors-dark.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/outdoors-m.webp"><img width="100%" src="./assets/outdoors.webp" alt="生活与户外"></picture></p>
 
-<p align="center"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" width="100%" srcset="./assets/snowmate-lift-m-still.webp"><source media="(prefers-reduced-motion: reduce)" width="100%" srcset="./assets/snowmate-lift-still.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/snowmate-lift-m.webp"><img width="100%" src="./assets/snowmate-lift.webp" alt="SnowMate 滑雪搭子 · 微信小程序。不要一个人上缆车啦，找到你的滑雪搭子吧。复制下方口令到微信聊天中发送，再点击打开。"></picture></p>
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" width="100%" srcset="./assets/snowmate-dawn-m-still.webp"><source media="(prefers-reduced-motion: reduce)" width="100%" srcset="./assets/snowmate-dawn-still.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/snowmate-dawn-m.webp"><img width="100%" src="./assets/snowmate-dawn.webp" alt="SnowMate 滑雪搭子 · 微信小程序。不要一个人上缆车啦，找到你的滑雪搭子吧。复制下方口令到微信聊天中发送，再点击打开。"></picture></p>
 
 ```
 #小程序://滑雪搭子/yU83aXEcRI6iCzm
@@ -33,6 +35,7 @@
 <details>
 <summary>查看项目源码与下载链接</summary>
 <ul>
+<li>兔不乖·知间　<a href="https://github.com/Sylvia-zhuojia/duizhaobu">查看源码</a>　·　<a href="https://github.com/Sylvia-zhuojia/duizhaobu/releases/latest">下载最新版离线包</a></li>
 <li>兔不乖的组件工作台　<a href="https://github.com/Sylvia-zhuojia/kitroom">查看源码</a>　·　<a href="https://sylvia-zhuojia.github.io/kitroom/kitroom.zip">下载源码 ZIP</a>　·　<a href="https://github.com/Sylvia-zhuojia/kitroom/blob/main/Kitroom-prompts.md">浏览提示词</a></li>
 <li>PM Evidence Agent　<a href="https://github.com/Sylvia-zhuojia/pm-evidence-agent">查看源码</a>　·　<a href="https://github.com/Sylvia-zhuojia/pm-evidence-agent/archive/refs/heads/main.zip">下载源码 ZIP</a></li>
 <li>交互式 PRD 评审　<a href="https://github.com/Sylvia-zhuojia/interactive-prd-review">查看源码</a>　·　<a href="https://github.com/Sylvia-zhuojia/interactive-prd-review/archive/refs/heads/main.zip">下载源码 ZIP</a></li>
