@@ -16,7 +16,7 @@
 
 <p align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" width="100%" srcset="./assets/outdoors-m-dark.webp"><source media="(prefers-color-scheme: dark)" width="100%" srcset="./assets/outdoors-dark.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/outdoors-m.webp"><img width="100%" src="./assets/outdoors.webp" alt="生活与户外"></picture></p>
 
-<p align="center"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" width="100%" srcset="./assets/snowmate-m-still.webp"><source media="(prefers-reduced-motion: reduce)" width="100%" srcset="./assets/snowmate-still.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/snowmate-m.webp"><img width="100%" src="./assets/snowmate.webp" alt="SnowMate 滑雪搭子 · 微信小程序。四道题认领雪宠，找个搭子一起滑雪。复制下方口令到微信聊天中发送，再点击打开。"></picture></p>
+<p align="center"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" width="100%" srcset="./assets/snowmate-lift-m-still.webp"><source media="(prefers-reduced-motion: reduce)" width="100%" srcset="./assets/snowmate-lift-still.webp"><source media="(max-width: 767px)" width="100%" srcset="./assets/snowmate-lift-m.webp"><img width="100%" src="./assets/snowmate-lift.webp" alt="SnowMate 滑雪搭子 · 微信小程序。不要一个人上缆车啦，找到你的滑雪搭子吧。复制下方口令到微信聊天中发送，再点击打开。"></picture></p>
 
 ```
 #小程序://滑雪搭子/yU83aXEcRI6iCzm
